@@ -1,1 +1,0 @@
-.....This page is under construction!......This project is my first attempt at creating a home control system that monitors lights , appliances and display their state on an LCD screen. The idea is that a person will not have to go around the house to check all points of interest individually, but look on the LCD screen which is conveniently placed to perform the check. 
